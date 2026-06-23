@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+output/history/*.html
+output/history/*.json
+output/history/consumed_runs.json
+brain/knowledge_base.json
+.streamlit/

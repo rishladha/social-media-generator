@@ -1,0 +1,36 @@
+# LinkedIn Engagement Tracker — Settings
+# Runtime configuration for the pipeline.
+
+apify:
+  api_token: "${APIFY_API_TOKEN}"
+  posts_actor: "harvestapi/linkedin-profile-posts"
+  comments_actor: "harvestapi/linkedin-profile-comments"
+  search_actor: "harvestapi/linkedin-posts-search"
+  max_results_per_profile: 20
+  max_results_per_search: 50
+  lookback_days: 3
+
+claude:
+  model: "claude-sonnet-4-20250514"
+  max_tokens: 4096
+
+pipeline:
+  content_preview_chars: 500
+  max_engagement_recommendations: 20
+  max_theme_suggestions: 5
+  max_post_ideas_per_theme: 2
+  dedup_window_days: 7
+
+scoring:
+  keyword_hit_weight: 2
+  strong_keyword_weight: 5
+  engagement_likes_weight: 0.01
+  engagement_comments_weight: 0.05
+  watchlist_person_bonus: 10
+  recency_bonus_max: 5
+  recency_decay_days: 3
+
+output:
+  format: "html"
+  output_dir: "output/history"
+  send_email: false

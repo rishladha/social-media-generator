@@ -1,0 +1,178 @@
+# LinkedIn Engagement Tracker — Watchlist
+# Add LinkedIn profile URLs for people you want to track regardless of topic.
+# Organize by category for clarity. The system fetches their posts + comments daily.
+#
+# Format:
+#   - url: https://www.linkedin.com/in/profile-slug/
+#     name: "Display Name"
+#     category: "category-tag"
+#     notes: "Why you're tracking this person"
+
+# ─── US — Sales & GTM Leaders ───────────────────────────────────────────────
+
+us_sales_gtm:
+  - url: "https://www.linkedin.com/in/jaborowsky/"
+    name: "Jacco van der Kooij"
+    category: "sales-methodology"
+    notes: "Founder of Winning by Design, SaaS sales methodology leader"
+
+  - url: "https://www.linkedin.com/in/kaborowsky/"
+    name: "Kyle Coleman"
+    category: "gtm-strategy"
+    notes: "CMO at Copy.ai, prolific GTM content creator"
+
+  - url: "https://www.linkedin.com/in/samblond/"
+    name: "Sam Blond"
+    category: "sales-leadership"
+    notes: "Former CRO at Brex, partner at Founders Fund, B2B sales thought leader"
+
+  - url: "https://www.linkedin.com/in/scottleese/"
+    name: "Scott Leese"
+    category: "sales-leadership"
+    notes: "Fractional CRO, author of Addicted to the Process, startup sales advisor"
+
+  - url: "https://www.linkedin.com/in/markroberge/"
+    name: "Mark Roberge"
+    category: "gtm-strategy"
+    notes: "Former CRO HubSpot, Harvard professor, author of The Sales Acceleration Formula"
+
+  - url: "https://www.linkedin.com/in/kellywright1/"
+    name: "Kelly Wright"
+    category: "sales-enablement"
+    notes: "VP Sales Enablement leader, enterprise sales strategy"
+
+  - url: "https://www.linkedin.com/in/jasonlemkin/"
+    name: "Jason Lemkin"
+    category: "saas-investor"
+    notes: "Founder of SaaStr, leading SaaS investor, prolific on GTM topics"
+
+  - url: "https://www.linkedin.com/in/morganjingalls/"
+    name: "Morgan J Ingram"
+    category: "outbound-sales"
+    notes: "Top outbound sales content creator, sales development thought leader"
+
+  - url: "https://www.linkedin.com/in/larrykim/"
+    name: "Larry Kim"
+    category: "growth-marketing"
+    notes: "CEO MobileMonkey, PPC/growth marketing, AI chatbot pioneer"
+
+  - url: "https://www.linkedin.com/in/heathermorgansf/"
+    name: "Heather Morgan"
+    category: "outbound-sales"
+    notes: "CEO Salesfolk, cold email and outbound B2B specialist"
+
+  - url: "https://www.linkedin.com/in/johnjbarrows/"
+    name: "John Barrows"
+    category: "sales-training"
+    notes: "Sales trainer for Salesforce, LinkedIn, Slack — modern sales training"
+
+  - url: "https://www.linkedin.com/in/jeaborella/"
+    name: "Jeb Blount"
+    category: "sales-training"
+    notes: "Author of Fanatical Prospecting, founder of Sales Gravy"
+
+  - url: "https://www.linkedin.com/in/caborowsky/"
+    name: "Chris Walker"
+    category: "demand-gen"
+    notes: "CEO Refine Labs, demand gen thought leader, dark social advocate"
+
+  - url: "https://www.linkedin.com/in/gaborowsky/"
+    name: "Gabe Larsen"
+    category: "sales-ai"
+    notes: "VP Growth at Kustomer, AI in sales/CX thought leader"
+
+  - url: "https://www.linkedin.com/in/beaborowsky/"
+    name: "Becc Holland"
+    category: "outbound-sales"
+    notes: "Founder of Flip the Script, creative outbound methodology"
+
+# ─── India — Sales, GTM & Startup Leaders ────────────────────────────────────
+
+india_sales_gtm:
+  - url: "https://www.linkedin.com/in/avlesh/"
+    name: "Avlesh Singh"
+    category: "saas-founder"
+    notes: "Co-founder WebEngage, Indian SaaS GTM thought leader"
+
+  - url: "https://www.linkedin.com/in/aborowsky-pallav/"
+    name: "Pallav Nadhani"
+    category: "saas-founder"
+    notes: "Co-founder FusionCharts, enterprise sales in India, angel investor"
+
+  - url: "https://www.linkedin.com/in/shreyasdoshi/"
+    name: "Shreyas Doshi"
+    category: "product-gtm"
+    notes: "Ex-Stripe/Twitter PM, product-GTM alignment, widely followed"
+
+  - url: "https://www.linkedin.com/in/vanitkumar/"
+    name: "Vanit Kumar"
+    category: "sales-leadership"
+    notes: "Sales leader in Indian SaaS ecosystem"
+
+  - url: "https://www.linkedin.com/in/sudheer-koneru/"
+    name: "Sudheer Koneru"
+    category: "saas-founder"
+    notes: "Founder Zenoti, enterprise SaaS sales leader"
+
+  - url: "https://www.linkedin.com/in/girishmathrubootham/"
+    name: "Girish Mathrubootham"
+    category: "saas-founder"
+    notes: "Founder Freshworks, Indian SaaS sales icon"
+
+  - url: "https://www.linkedin.com/in/kaborowsky-krish/"
+    name: "Krish Subramanian"
+    category: "saas-founder"
+    notes: "Co-founder Chargebee, B2B SaaS pricing and GTM"
+
+  - url: "https://www.linkedin.com/in/sanjivbikhchandani/"
+    name: "Sanjeev Bikhchandani"
+    category: "founder-investor"
+    notes: "Founder Info Edge (Naukri), prolific on Indian startup ecosystem"
+
+  - url: "https://www.linkedin.com/in/ashish-gupta-vc/"
+    name: "Ashish Gupta"
+    category: "investor"
+    notes: "Helion Venture Partners, invests in B2B SaaS in India"
+
+  - url: "https://www.linkedin.com/in/srivatsan-venkatesan/"
+    name: "Srivatsan Venkatesan"
+    category: "sales-leadership"
+    notes: "Sales leader in Indian B2B SaaS, GTM practitioner"
+
+# ─── AI + Sales Tech Voices ──────────────────────────────────────────────────
+
+ai_sales_voices:
+  - url: "https://www.linkedin.com/in/aborowsky-oana/"
+    name: "Oana Mangiurea"
+    category: "ai-sales"
+    notes: "AI sales tools thought leader"
+
+  - url: "https://www.linkedin.com/in/maxaltschuler/"
+    name: "Max Altschuler"
+    category: "sales-tech"
+    notes: "VP Marketing Outreach, founder Sales Hacker — sales tech ecosystem"
+
+  - url: "https://www.linkedin.com/in/tinloof/"
+    name: "Tina Loof"
+    category: "ai-gtm"
+    notes: "AI-first GTM strategies"
+
+  - url: "https://www.linkedin.com/in/matt-plank/"
+    name: "Matt Plank"
+    category: "revenue-ai"
+    notes: "Revenue intelligence and AI in sales operations"
+
+  - url: "https://www.linkedin.com/in/sarahlloydglobal/"
+    name: "Sarah Lloyd"
+    category: "sales-enablement"
+    notes: "Global sales enablement, enterprise training"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# IMPORTANT: Replace placeholder URLs above with verified LinkedIn profile URLs.
+# To find correct URLs:
+#   1. Search the person's name on LinkedIn
+#   2. Copy the URL from their profile page
+#   3. Format: https://www.linkedin.com/in/<slug>/
+#
+# You can add/remove people anytime. Changes take effect on the next pipeline run.
+# ──────────────────────────────────────────────────────────────────────────────
